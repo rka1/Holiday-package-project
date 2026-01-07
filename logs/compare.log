@@ -1,0 +1,257 @@
+2025-12-20 15:16:42,656 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Compare Packages Application Started
+2025-12-20 15:16:43,172 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Starting HolidayComparePackagesApplication using Java 17.0.17 with PID 12235 (/home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages)
+2025-12-20 15:16:43,176 INFO  com.example.comparepackages.HolidayComparePackagesApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-20 15:16:43,989 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-20 15:16:44,059 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 56 ms. Found 1 JPA repository interface.
+2025-12-20 15:16:44,639 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2025-12-20 15:16:44,653 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8084"]
+2025-12-20 15:16:44,656 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-20 15:16:44,657 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-12-20 15:16:44,717 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-20 15:16:44,718 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1483 ms
+2025-12-20 15:16:44,908 INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-20 15:16:44,970 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-12-20 15:16:45,012 INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-20 15:16:45,284 INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-20 15:16:45,318 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-20 15:16:45,747 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1805ec96
+2025-12-20 15:16:45,749 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-20 15:16:46,898 INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-20 15:16:47,009 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-20 15:16:47,388 WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-20 15:16:47,812 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8084"]
+2025-12-20 15:16:47,827 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2025-12-20 15:16:47,841 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Started HolidayComparePackagesApplication in 5.085 seconds (process running for 6.216)
+2025-12-20 15:17:54,279 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-20 15:17:54,280 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-20 15:17:54,281 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-20 15:17:54,386 INFO  com.example.comparepackages.service.HolidayPackageService - Saving package null
+2025-12-20 15:19:38,695 INFO  com.example.comparepackages.service.HolidayPackageService - Saving package Goa Trip
+2025-12-20 15:20:13,656 INFO  com.example.comparepackages.service.HolidayPackageService - Saving package Manali Trip
+2025-12-20 15:28:06,086 INFO  com.example.comparepackages.service.HolidayPackageService - Saving package Pondicherry Trip
+2025-12-20 15:30:52,575 WARN  org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.bind.MissingServletRequestParameterException: Required request parameter 'id1' for method parameter type Long is not present]
+2025-12-20 15:39:50,334 INFO  com.example.comparepackages.service.HolidayPackageService - Comparing packages 1 and 2
+2025-12-20 15:40:16,837 INFO  com.example.comparepackages.service.HolidayPackageService - Comparing packages 3 and 2
+2025-12-20 15:44:44,020 INFO  com.example.comparepackages.service.HolidayPackageService - Comparing packages 3 and 4
+2025-12-20 15:51:22,932 INFO  org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-20 15:51:22,936 INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8084"]
+2025-12-20 15:51:22,943 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-20 15:51:22,946 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-20 15:51:22,953 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-20 16:10:13,872 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Compare Packages Application Started
+2025-12-20 16:10:14,682 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Starting HolidayComparePackagesApplication using Java 17.0.17 with PID 16948 (/home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages)
+2025-12-20 16:10:14,694 INFO  com.example.comparepackages.HolidayComparePackagesApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-20 16:10:16,286 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-20 16:10:16,369 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 71 ms. Found 1 JPA repository interface.
+2025-12-20 16:10:17,135 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2025-12-20 16:10:17,149 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:10:17,152 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-20 16:10:17,153 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-12-20 16:10:17,226 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-20 16:10:17,226 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2400 ms
+2025-12-20 16:10:17,438 INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-20 16:10:17,505 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-12-20 16:10:17,547 INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-20 16:10:17,845 INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-20 16:10:17,883 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-20 16:10:18,269 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3fc1abf
+2025-12-20 16:10:18,272 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-20 16:10:19,337 INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-20 16:10:19,391 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-20 16:10:19,447 WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-20 16:10:20,150 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:10:20,181 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2025-12-20 16:10:20,200 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Started HolidayComparePackagesApplication in 6.158 seconds (process running for 8.166)
+2025-12-20 16:11:48,669 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-20 16:11:48,670 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-20 16:11:48,672 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-12-20 16:11:48,692 WARN  org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2025-12-20 16:13:44,591 WARN  org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2025-12-20 16:18:11,751 INFO  org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-20 16:18:11,755 INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:18:11,760 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-20 16:18:11,763 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-20 16:18:11,772 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-20 16:33:39,884 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Starting HolidayComparePackagesApplication using Java 17.0.17 with PID 19790 (/home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages)
+2025-12-20 16:33:39,907 INFO  com.example.comparepackages.HolidayComparePackagesApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-20 16:33:40,852 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-20 16:33:40,942 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 79 ms. Found 1 JPA repository interface.
+2025-12-20 16:33:41,497 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2025-12-20 16:33:41,513 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:33:41,516 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-20 16:33:41,516 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-12-20 16:33:41,580 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-20 16:33:41,581 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1608 ms
+2025-12-20 16:33:41,806 INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-20 16:33:41,872 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-12-20 16:33:41,919 INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-20 16:33:42,266 INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-20 16:33:42,304 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-20 16:33:42,791 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cc8adff
+2025-12-20 16:33:42,793 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-20 16:33:43,800 INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-20 16:33:43,852 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-20 16:33:44,162 WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-20 16:33:44,541 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:33:44,557 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2025-12-20 16:33:44,572 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Started HolidayComparePackagesApplication in 5.14 seconds (process running for 6.374)
+2025-12-20 16:35:11,136 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-20 16:35:11,137 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-20 16:35:11,140 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2025-12-20 16:41:12,864 INFO  org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-20 16:41:12,868 INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:41:12,873 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-20 16:41:12,876 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-20 16:41:12,884 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-20 16:41:47,651 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Starting HolidayComparePackagesApplication using Java 17.0.17 with PID 20869 (/home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages)
+2025-12-20 16:41:47,664 INFO  com.example.comparepackages.HolidayComparePackagesApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-20 16:41:48,465 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-20 16:41:48,526 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 52 ms. Found 1 JPA repository interface.
+2025-12-20 16:41:49,070 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2025-12-20 16:41:49,083 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:41:49,086 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-20 16:41:49,087 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-12-20 16:41:49,148 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-20 16:41:49,148 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1406 ms
+2025-12-20 16:41:49,335 INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-20 16:41:49,394 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-12-20 16:41:49,430 INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-20 16:41:49,687 INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-20 16:41:49,720 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-20 16:41:50,064 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77d0dbba
+2025-12-20 16:41:50,066 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-20 16:41:51,071 INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-20 16:41:51,125 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-20 16:41:51,522 WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-20 16:41:51,972 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:41:51,988 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2025-12-20 16:41:52,001 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Started HolidayComparePackagesApplication in 4.82 seconds (process running for 6.096)
+2025-12-20 16:42:03,216 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-20 16:42:03,216 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-20 16:42:03,218 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-20 16:42:41,650 INFO  org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-20 16:42:41,654 INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:42:41,661 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-20 16:42:41,665 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-20 16:42:41,675 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-20 16:42:45,527 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Starting HolidayComparePackagesApplication using Java 17.0.17 with PID 21044 (/home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages)
+2025-12-20 16:42:45,537 INFO  com.example.comparepackages.HolidayComparePackagesApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-20 16:42:46,291 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-20 16:42:46,366 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 54 ms. Found 1 JPA repository interface.
+2025-12-20 16:42:46,921 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2025-12-20 16:42:46,934 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:42:46,937 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-20 16:42:46,937 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-12-20 16:42:46,997 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-20 16:42:46,998 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1407 ms
+2025-12-20 16:42:47,193 INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-20 16:42:47,255 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-12-20 16:42:47,294 INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-20 16:42:47,583 INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-20 16:42:47,617 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-20 16:42:47,967 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@67ceeffd
+2025-12-20 16:42:47,969 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-20 16:42:48,938 INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-20 16:42:48,987 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-20 16:42:49,280 WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-20 16:42:49,656 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:42:49,679 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2025-12-20 16:42:49,693 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Started HolidayComparePackagesApplication in 4.576 seconds (process running for 5.663)
+2025-12-20 16:42:55,308 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-20 16:42:55,309 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-20 16:42:55,311 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-20 16:48:38,771 INFO  org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-20 16:48:38,783 INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8084"]
+2025-12-20 16:48:38,798 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-20 16:48:38,802 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-20 16:48:38,817 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-28 17:17:52,632 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Starting HolidayComparePackagesApplication using Java 17.0.17 with PID 9446 (/home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages)
+2025-12-28 17:17:52,648 INFO  com.example.comparepackages.HolidayComparePackagesApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-28 17:17:53,447 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-28 17:17:53,507 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 51 ms. Found 1 JPA repository interface.
+2025-12-28 17:17:54,057 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2025-12-28 17:17:54,070 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8084"]
+2025-12-28 17:17:54,073 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-28 17:17:54,074 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-12-28 17:17:54,137 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-28 17:17:54,137 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1437 ms
+2025-12-28 17:17:54,341 INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-28 17:17:54,407 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-12-28 17:17:54,449 INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-28 17:17:54,752 INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-28 17:17:54,788 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-28 17:17:55,199 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@19647566
+2025-12-28 17:17:55,201 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-28 17:17:56,188 INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-28 17:17:56,240 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-28 17:17:56,542 WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-28 17:17:56,941 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8084"]
+2025-12-28 17:17:56,956 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2025-12-28 17:17:56,969 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Started HolidayComparePackagesApplication in 4.752 seconds (process running for 6.021)
+2025-12-28 17:18:25,379 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-28 17:18:25,379 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-28 17:18:25,381 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-12-28 17:47:44,643 INFO  org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-28 17:47:44,647 INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8084"]
+2025-12-28 17:47:44,656 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-28 17:47:44,659 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-28 17:47:44,666 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-28 17:48:53,712 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Starting HolidayComparePackagesApplication using Java 17.0.17 with PID 13233 (/home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages)
+2025-12-28 17:48:53,724 INFO  com.example.comparepackages.HolidayComparePackagesApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-28 17:48:54,481 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-28 17:48:54,545 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 54 ms. Found 1 JPA repository interface.
+2025-12-28 17:48:55,092 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2025-12-28 17:48:55,106 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8084"]
+2025-12-28 17:48:55,109 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-28 17:48:55,110 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-12-28 17:48:55,168 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-28 17:48:55,169 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1385 ms
+2025-12-28 17:48:55,359 INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-28 17:48:55,418 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-12-28 17:48:55,458 INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-28 17:48:55,733 INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-28 17:48:55,766 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-28 17:48:56,122 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@35329a05
+2025-12-28 17:48:56,124 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-28 17:48:57,094 INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-28 17:48:57,147 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-28 17:48:57,454 WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-28 17:48:57,865 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8084"]
+2025-12-28 17:48:57,881 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2025-12-28 17:48:57,894 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Started HolidayComparePackagesApplication in 4.579 seconds (process running for 5.651)
+2025-12-28 17:49:42,315 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-28 17:49:42,315 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-28 17:49:42,317 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-28 17:55:02,674 INFO  org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-28 17:55:02,678 INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8084"]
+2025-12-28 17:55:02,684 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-28 17:55:02,687 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-28 17:55:02,695 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-12-28 17:55:56,026 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Starting HolidayComparePackagesApplication using Java 17.0.17 with PID 14286 (/home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tool-suite-4-4.23.1.RELEASE/holiday-compare-packages)
+2025-12-28 17:55:56,037 INFO  com.example.comparepackages.HolidayComparePackagesApplication - No active profile set, falling back to 1 default profile: "default"
+2025-12-28 17:55:56,921 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-28 17:55:56,990 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 58 ms. Found 1 JPA repository interface.
+2025-12-28 17:55:57,580 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8084 (http)
+2025-12-28 17:55:57,593 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8084"]
+2025-12-28 17:55:57,595 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-28 17:55:57,596 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.17]
+2025-12-28 17:55:57,658 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-28 17:55:57,659 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1565 ms
+2025-12-28 17:55:57,861 INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-28 17:55:57,929 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2025-12-28 17:55:57,974 INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-12-28 17:55:58,382 INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-28 17:55:58,418 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-28 17:55:58,792 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@a120b9
+2025-12-28 17:55:58,795 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-28 17:55:59,951 INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-28 17:56:00,004 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-28 17:56:00,322 WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-28 17:56:00,723 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8084"]
+2025-12-28 17:56:00,753 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8084 (http) with context path ''
+2025-12-28 17:56:00,779 INFO  com.example.comparepackages.HolidayComparePackagesApplication - Started HolidayComparePackagesApplication in 5.184 seconds (process running for 6.427)
+2025-12-28 17:58:28,401 INFO  org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-12-28 17:58:28,405 INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8084"]
+2025-12-28 17:58:28,412 INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-28 17:58:28,415 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-12-28 17:58:28,426 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
